@@ -4,160 +4,510 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Eslam Nour Eldeen | Flutter Developer</title>
+    <meta name="description"
+        content="Eslam Nour Eldeen — Flutter & Mobile Application Developer with 4+ years building cross-platform mobile, desktop and enterprise POS applications.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div class="container">
-        <!-- Left Side: Picture -->
-        <div class="profile-pic">
-            <img src="profile.png" alt="Eslam Nour Eldeen">
-        </div>
+    <!-- ========== Navigation ========== -->
+    <header class="navbar" id="navbar">
+        <a href="#home" class="logo">Eslam<span>.</span></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links" id="navLinks">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+            <a href="https://drive.google.com/drive/folders/1xx4R3zmZ8hDZJJP5wJfZyK-jx6M8yPyP?usp=sharing"
+                target="_blank" rel="noopener" class="nav-cv">My CV</a>
+        </nav>
+    </header>
 
-        <!-- Right Side: Name and Job Title -->
-        <div class="info">
-            <h1 class="name">Eslam Nour Eldeen</h1>
-            <p class="job-title">Flutter Developer</p>
+    <!-- ========== Hero ========== -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-inner">
+            <div class="hero-text reveal">
+                <p class="hero-hello">Hello, I'm</p>
+                <h1 class="name">Eslam Nour Eldeen</h1>
+                <p class="job-title">Flutter Developer <span class="sep">|</span> Mobile Application Developer</p>
+                <p class="hero-sub">Building cross-platform mobile, desktop &amp; enterprise POS applications with
+                    Flutter and Dart.</p>
+                <div class="hero-actions">
+                    <a href="https://drive.google.com/drive/folders/1xx4R3zmZ8hDZJJP5wJfZyK-jx6M8yPyP?usp=sharing"
+                        target="_blank" rel="noopener" class="btn btn-primary">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" />
+                        </svg>
+                        Download CV
+                    </a>
+                    <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/Begato22" target="_blank" rel="noopener" aria-label="GitHub">
+                        <img src="github-icon.png" alt="GitHub" class="icon">
+                    </a>
+                    <a href="https://www.linkedin.com/in/eslam-nour-eldeen-9057b11aa/" target="_blank" rel="noopener"
+                        aria-label="LinkedIn">
+                        <img src="linkedin-icon.webp" alt="LinkedIn" class="icon">
+                    </a>
+                    <a href="https://wa.me/+201201742990" target="_blank" rel="noopener" aria-label="WhatsApp">
+                        <img src="whatsapp-icon.png" alt="WhatsApp" class="icon">
+                    </a>
+                </div>
+            </div>
+            <div class="profile-pic reveal">
+                <div class="pic-glow"></div>
+                <img src="profile.png" alt="Eslam Nour Eldeen">
+                <div class="pic-badge">
+                    <strong>4+</strong>
+                    <span>Years of<br>Experience</span>
+                </div>
+            </div>
         </div>
-    </div>
+        <a href="#about" class="scroll-down" aria-label="Scroll down"><span></span></a>
+    </section>
 
-    <!-- About Me Section -->
-    <div class="about-me-section">
-        <div class="about-content">
-            <h2 class="about-title">About Me</h2>
-            <p class="about-details">I am a passionate Flutter developer with experience in building beautiful and
-                functional applications. I enjoy learning new technologies and improving my skills.</p>
+    <!-- ========== About Me ========== -->
+    <section class="section about-me-section" id="about">
+        <div class="smart-divider"><span>About Me</span></div>
+        <div class="about-grid">
+            <div class="about-content reveal">
+                <h2 class="about-title">Professional Summary</h2>
+                <p class="about-details">I am a passionate Flutter developer with experience in building beautiful and
+                    functional applications. I enjoy learning new technologies and improving my skills.</p>
+                <p class="about-details">Software Engineer with <strong>4+ years</strong> of commercial experience
+                    specializing in cross-platform desktop, mobile, and enterprise POS applications using
+                    <strong>Flutter and Dart</strong>. Demonstrated track record in building complex, large-scale
+                    solutions adhering to <strong>Clean Architecture</strong>, <strong>SOLID principles</strong>, and
+                    state management via <strong>BLoC/Cubit</strong> and Equatable.</p>
+                <p class="about-details">Expert in multi-display Windows Desktop environments, real-time communications
+                    (WebSockets/MQTT), offline-first data persistence (Isar/SQLite), and peripheral integrations (Nebula
+                    POS payment terminals, ZPL/ESC-POS thermal printers). Skilled in leveraging Cursor AI IDE for
+                    accelerated development and participating in Azure DevOps CI/CD pipelines.</p>
+            </div>
+            <div class="about-facts reveal">
+                <div class="fact"><strong>4+</strong><span>Years Experience</span></div>
+                <div class="fact"><strong>5</strong><span>Companies Projects</span></div>
+                <div class="fact"><strong>3</strong><span>Deployed Apps</span></div>
+                <div class="fact"><strong>100+</strong><span>Students Mentored</span></div>
+                <div class="fact-info">
+                    <p><span>Location</span>Alexandria, Egypt</p>
+                    <p><span>Email</span><a href="mailto:eslam.rali@gmail.com">eslam.rali@gmail.com</a></p>
+                    <p><span>Languages</span>Arabic (Fluent), English (Intermediate)</p>
+                </div>
+            </div>
         </div>
-    </div>
-    <!-- Divider between About Me and Projects Section -->
-    <div class="smart-divider">
-        <span>Projects</span>
-    </div>
-    <div class="projects-section">
-        <div class="projects-container">
-            <!-- Image Container with Overlay -->
+    </section>
+
+    <!-- ========== Experience ========== -->
+    <section class="section" id="experience">
+        <div class="smart-divider"><span>Experience</span></div>
+        <div class="timeline">
+            <article class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="exp-card">
+                    <div class="exp-head">
+                        <div>
+                            <h3>Flutter Developer</h3>
+                            <p class="exp-company">POSBANK ME</p>
+                        </div>
+                        <div class="exp-meta">
+                            <span class="exp-date">April 2023 – Present</span>
+                            <span class="exp-loc">Manama, Bahrain (Remote / Regional)</span>
+                        </div>
+                    </div>
+                    <ul class="exp-list">
+                        <li>Architected and delivered production-grade POS solutions including <a
+                                href="https://play.google.com/store/apps/details?id=com.posbankbh.popsenterprise.cloud&hl=ar"
+                                target="_blank" rel="noopener">Snapos App</a> adhering to Clean Architecture and
+                            BLoC/Cubit state management.</li>
+                        <li>Engineered dual-display UI/UX for Windows Desktop POS systems (Pops Restaurant), providing
+                            synchronized customer and cashier interface layouts.</li>
+                        <li>Implemented real-time bidirectional data synchronization using WebSockets and MQTT to
+                            coordinate instant order states between front-of-house and kitchen displays.</li>
+                        <li>Integrated Nebula payment terminals over TCP/IP and created automated slip rendering
+                            engines for ZPL and ESC/POS thermal receipt printers.</li>
+                        <li>Developed offline-first data persistence using Isar Database and SQLite, guaranteeing
+                            zero-downtime transaction capability for high-volume merchant operations.</li>
+                        <li>Utilized Cursor AI to accelerate feature implementation and refactoring, while monitoring
+                            automated build pipelines in Azure DevOps.</li>
+                        <li>Conducted code reviews, PR approvals, and technical writing entirely in English across
+                            cross-border teams.</li>
+                    </ul>
+                    <div class="tags">
+                        <span>Flutter</span><span>BLoC/Cubit</span><span>Clean Architecture</span><span>Windows
+                            Desktop</span><span>WebSockets</span><span>MQTT</span><span>Isar</span><span>SQLite</span><span>Azure
+                            DevOps</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="exp-card">
+                    <div class="exp-head">
+                        <div>
+                            <h3>Flutter Developer</h3>
+                            <p class="exp-company">Stack Deans Software</p>
+                        </div>
+                        <div class="exp-meta">
+                            <span class="exp-date">June 2022 – Jan 2023</span>
+                            <span class="exp-loc">Alexandria, Egypt</span>
+                        </div>
+                    </div>
+                    <ul class="exp-list">
+                        <li>Developed <a href="https://play.google.com/store/apps/details?id=com.fitbird.stackdeans"
+                                target="_blank" rel="noopener">FitBird</a>, a responsive cross-platform fitness mobile
+                            application integrated with RESTful APIs.</li>
+                        <li>Built <a href="https://play.google.com/store/apps/details?id=ae.stackdeans.ilaundry"
+                                target="_blank" rel="noopener">ILaundry</a> order tracking system and Kayan playground
+                            booking platform with dual user/driver roles.</li>
+                        <li>Translated Figma UI/UX designs into pixel-perfect, responsive Flutter screens across
+                            different Android screen sizes.</li>
+                        <li>Integrated REST APIs with JSON serialization, handling loading, error, and empty states for
+                            a smooth user experience.</li>
+                        <li>Integrated Google Maps and Firebase Cloud Messaging for real-time order tracking and push
+                            notifications between customers and drivers.</li>
+                        <li>Built bilingual Arabic/English interfaces with full RTL support and localization.</li>
+                    </ul>
+                    <div class="tags">
+                        <span>Flutter</span><span>REST APIs</span><span>Figma</span><span>Google
+                            Maps</span><span>Firebase FCM</span><span>RTL / Localization</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="exp-card">
+                    <div class="exp-head">
+                        <div>
+                            <h3>Teaching Assistant</h3>
+                            <p class="exp-company">Alexandria National University (Part-Time)</p>
+                        </div>
+                        <div class="exp-meta">
+                            <span class="exp-date">Sept 2023 – Present</span>
+                            <span class="exp-loc">Alexandria, Egypt</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="exp-card">
+                    <div class="exp-head">
+                        <div>
+                            <h3>Teaching Assistant</h3>
+                            <p class="exp-company">Faculty of Computers &amp; Data Science, Alexandria University</p>
+                        </div>
+                        <div class="exp-meta">
+                            <span class="exp-date">Feb 2022 – May 2022</span>
+                            <span class="exp-loc">Alexandria, Egypt</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="exp-card">
+                    <div class="exp-head">
+                        <div>
+                            <h3>Teaching Assistant</h3>
+                            <p class="exp-company">Egyptian Institute Academy (EIA)</p>
+                        </div>
+                        <div class="exp-meta">
+                            <span class="exp-date">Oct 2021 – June 2022</span>
+                            <span class="exp-loc">Alexandria, Egypt</span>
+                        </div>
+                    </div>
+                    <ul class="exp-list">
+                        <li>Taught programming fundamentals and OOP concepts to 100+ students through practical
+                            exercises and hands-on mentoring.</li>
+                    </ul>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ========== Skills ========== -->
+    <section class="section" id="skills">
+        <div class="smart-divider"><span>Technical Skills</span></div>
+        <div class="skills-grid">
+            <div class="skill-card reveal">
+                <div class="skill-icon">&lt;/&gt;</div>
+                <h3>Languages &amp; Principles</h3>
+                <div class="tags">
+                    <span>Dart</span><span>Java</span><span>C/C++</span><span>Python</span><span>OOP</span><span>SOLID
+                        Principles</span><span>Design Patterns</span><span>Data Structures &amp; Algorithms</span>
+                </div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="skill-icon">◆</div>
+                <h3>Frameworks &amp; Architecture</h3>
+                <div class="tags">
+                    <span>Flutter (Mobile, Tablet &amp; Windows Desktop Dual-Display UI)</span><span>Clean
+                        Architecture</span><span>BLoC / Cubit</span>
+                </div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="skill-icon">⇄</div>
+                <h3>Real-Time &amp; Networking</h3>
+                <div class="tags">
+                    <span>WebSockets</span><span>MQTT</span><span>REST APIs</span><span>Dio Interceptors</span><span>JWT
+                        Authentication</span><span>Secure Storage</span>
+                </div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="skill-icon">▤</div>
+                <h3>Databases &amp; Offline Persistence</h3>
+                <div class="tags">
+                    <span>Isar Database</span><span>SQLite / SQFlite</span><span>Hive</span>
+                </div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="skill-icon">⎙</div>
+                <h3>Hardware &amp; Terminals Integration</h3>
+                <div class="tags">
+                    <span>Nebula Payment Terminals (TCP/IP)</span><span>ESC/POS &amp; ZPL thermal
+                        printers</span><span>Network Hardware Communication</span>
+                </div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="skill-icon">✦</div>
+                <h3>AI-Assisted Development</h3>
+                <div class="tags">
+                    <span>Claude AI</span><span>Cursor AI</span><span>Codex</span><span>GitHub Copilot</span>
+                </div>
+                <p class="skill-note">Integrated daily for fast code generation, refactoring, and debugging.</p>
+            </div>
+            <div class="skill-card reveal">
+                <div class="skill-icon">⚙</div>
+                <h3>DevOps &amp; Tooling</h3>
+                <div class="tags">
+                    <span>Git</span><span>GitHub</span><span>GitLab</span><span>Microsoft
+                        Azure</span><span>CI/CD</span><span>GitHub Actions</span><span>Docker
+                        (basic)</span><span>Firebase</span><span>Flutter DevTools</span><span>Android
+                        Studio</span><span>VS Code</span><span>Jira</span>
+                </div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="skill-icon">⬡</div>
+                <h3>Package Authoring</h3>
+                <p class="skill-note">Open-source package authoring on Pub.dev:</p>
+                <div class="tags">
+                    <a class="tag-link" href="https://pub.dev/packages/string_to_letters_plugin" target="_blank"
+                        rel="noopener">string_to_letters_plugin ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Projects Overview ========== -->
+    <section class="section projects-section" id="projects">
+        <div class="smart-divider"><span>Projects</span></div>
+        <div class="projects-container reveal">
             <div class="image-container">
                 <img class="projects-image" src="projects-image.webp" alt="Projects Image">
                 <div class="overlay">
-                    <a href="#popular-projects" class="view-project" onclick="scrollToPopularProjects()">View
-                        Project</a>
+                    <a href="#popular-projects" class="view-project">View Project</a>
                 </div>
             </div>
-
-
-
-
             <div class="projects-left">
-                <div class="projects-card"> <!-- First card -->
+                <div class="projects-card">
                     <h3 class="projects-count">4</h3>
                     <p class="projects-description">Personal projects</p>
                 </div>
-                <div class="projects-card"> <!-- Second card -->
+                <div class="projects-card">
                     <h3 class="projects-count">3</h3>
                     <p class="projects-description">Deployed</p>
                 </div>
-                <div class="projects-card"> <!-- Third card -->
+                <div class="projects-card">
                     <h3 class="projects-count">5</h3>
                     <p class="projects-description">Companies Projects</p>
                 </div>
             </div>
         </div>
-    </div>
-    <div class="smart-divider">
-        <span>popular Projects</span>
-    </div>
-    <!-- Popular Projects Section -->
-    <div class="popular-projects-section" id="popular-projects">
-        <div class="popular-projects-container">
-            <div class="popular-project-card" data-target="popular-projects"
-                onclick="window.location='https://github.com/Begato22/pms'">
-                <img src="PlayStation-Management-System.png" alt="Project 1 Logo" class="project-logo">
-                <h3 class="project-name">PlayStation Management System</h3>
-            </div>
-            <div class="popular-project-card" data-target="popular-projects"
-                onclick="window.location='https://github.com/Begato22/valorant-app'">
-                <img src="Valorant.png" alt="Project 2 Logo" class="project-logo">
-                <h3 class="project-name">Valorant</h3>
-            </div>
-            <div class="popular-project-card" data-target="popular-projects"
-                onclick="window.location='https://github.com/Begato22/Web-Socket-Live-Chatting'">
-                <img src="Web-Socket-Live-Chatting.png" alt="Project 3 Logo" class="project-logo">
-                <h3 class="project-name">Web Socket Live Chatting</h3>
-            </div>
+    </section>
 
-            <div class="popular-project-card" data-target="popular-projects"
-                onclick="window.location='https://github.com/Begato22/Interactive-Avatar-Login-Screen'">
-                <img src="Interactive-Avatar-Login-Screen.png" alt="Project 3 Logo" class="project-logo">
-                <h3 class="project-name">Interactive Avatar Login Screen</h3>
-            </div>
-        </div>
-        <!-- Add more cards as needed -->
-    </div>
-    <div class="smart-divider">
-        <span>Companies Projects</span>
-    </div>
-    <!-- Popular Projects Section -->
-    <div class="popular-projects-section" id="popular-projects">
+    <!-- ========== Popular Projects ========== -->
+    <section class="section popular-projects-section" id="popular-projects">
+        <div class="smart-divider"><span>Popular Projects</span></div>
         <div class="popular-projects-container">
-            <div class="popular-project-card" data-target="popular-projects"
-                onclick="window.location='https://play.google.com/store/apps/details?id=com.posbankbh.popsenterprise.cloud&hl=ar'">
-                <img src="pops enterprise.png" alt="Project 1 Logo" class="project-logo">
+            <a class="popular-project-card reveal" href="https://github.com/Begato22/pms" target="_blank"
+                rel="noopener">
+                <img src="PlayStation-Management-System.png" alt="PlayStation Management System"
+                    class="project-logo">
+                <h3 class="project-name">PlayStation Management System</h3>
+            </a>
+            <a class="popular-project-card reveal" href="https://github.com/Begato22/valorant-app" target="_blank"
+                rel="noopener">
+                <img src="Valorant.png" alt="Valorant" class="project-logo">
+                <h3 class="project-name">Valorant</h3>
+            </a>
+            <a class="popular-project-card reveal" href="https://github.com/Begato22/Web-Socket-Live-Chatting"
+                target="_blank" rel="noopener">
+                <img src="Web-Socket-Live-Chatting.png" alt="Web Socket Live Chatting" class="project-logo">
+                <h3 class="project-name">Web Socket Live Chatting</h3>
+            </a>
+            <a class="popular-project-card reveal"
+                href="https://github.com/Begato22/Interactive-Avatar-Login-Screen" target="_blank" rel="noopener">
+                <img src="Interactive-Avatar-Login-Screen.png" alt="Interactive Avatar Login Screen"
+                    class="project-logo">
+                <h3 class="project-name">Interactive Avatar Login Screen</h3>
+            </a>
+        </div>
+    </section>
+
+    <!-- ========== Companies Projects ========== -->
+    <section class="section popular-projects-section" id="companies-projects">
+        <div class="smart-divider"><span>Companies Projects</span></div>
+        <div class="popular-projects-container">
+            <a class="popular-project-card reveal"
+                href="https://play.google.com/store/apps/details?id=com.posbankbh.popsenterprise.cloud&hl=ar"
+                target="_blank" rel="noopener">
+                <img src="pops enterprise.png" alt="Snapos" class="project-logo">
                 <h3 class="project-name">Snapose</h3>
-            </div>
-            <div class="popular-project-card" data-target="popular-projects"
-                onclick="window.location='https://play.google.com/store/apps/details?id=com.fitbird.stackdeans'">
-                <img src="fitBird.png" alt="Project 2 Logo" class="project-logo">
+                <p class="project-company">POSBANK ME</p>
+            </a>
+            <a class="popular-project-card reveal"
+                href="https://play.google.com/store/apps/details?id=com.fitbird.stackdeans" target="_blank"
+                rel="noopener">
+                <img src="fitBird.png" alt="FitBird" class="project-logo">
                 <h3 class="project-name">FitBird</h3>
-            </div>
-            <div class="popular-project-card" data-target="popular-projects"
-                onclick="window.location='https://play.google.com/store/apps/details?id=ae.stackdeans.ilaundry'">
-                <img src="iLaundryae.png" alt="Project 3 Logo" class="project-logo">
+                <p class="project-company">Stack Deans Software</p>
+            </a>
+            <a class="popular-project-card reveal"
+                href="https://play.google.com/store/apps/details?id=ae.stackdeans.ilaundry" target="_blank"
+                rel="noopener">
+                <img src="iLaundryae.png" alt="iLaundryae" class="project-logo">
                 <h3 class="project-name">iLaundryae</h3>
+                <p class="project-company">Stack Deans Software</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- ========== Education & Certifications ========== -->
+    <section class="section" id="education">
+        <div class="smart-divider"><span>Education &amp; Certifications</span></div>
+        <div class="edu-grid">
+            <div class="edu-col reveal">
+                <h3 class="col-title">Education</h3>
+                <div class="edu-card">
+                    <div class="edu-head">
+                        <h4>MSc in Computer Science</h4>
+                        <span class="exp-date">2022 – Paused</span>
+                    </div>
+                    <p class="exp-company">Alexandria University</p>
+                    <p class="exp-loc">Alexandria, Egypt</p>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-head">
+                        <h4>BSc in Computer Science</h4>
+                        <span class="exp-date">2018 – 2021</span>
+                    </div>
+                    <p class="exp-company">Alexandria University</p>
+                    <p class="exp-loc">Alexandria, Egypt</p>
+                    <p class="gpa">GPA: <strong>3.41 / 4.00</strong></p>
+                </div>
+            </div>
+            <div class="edu-col reveal">
+                <h3 class="col-title">Certifications</h3>
+                <ul class="cert-list">
+                    <li><strong>Clean Architecture in Flutter</strong><span>Udemy</span></li>
+                    <li><strong>Flutter Development Bootcamp</strong><span>Udemy</span></li>
+                    <li><strong>Front-End Web Development</strong><span>Microsoft &amp; Ministry of Youth</span></li>
+                    <li><strong>UI/UX Design</strong><span>Information Technology Institute (ITI)</span></li>
+                </ul>
             </div>
         </div>
-        <!-- Add more cards as needed -->
-    </div>
-    <div class="social-contact-section">
+    </section>
+
+    <!-- ========== Contact ========== -->
+    <section class="social-contact-section" id="contact">
+        <h2 class="social-title">Let's Work Together</h2>
+        <p class="contact-sub">Have a project in mind or an opportunity to share? Reach out through any of these.</p>
+        <div class="contact-grid">
+            <a class="contact-card" href="tel:+201201742990">
+                <span class="c-label">Phone</span>
+                <span class="c-value">+20 120 174 2990</span>
+            </a>
+            <a class="contact-card" href="tel:+201555009303">
+                <span class="c-label">Phone</span>
+                <span class="c-value">+20 155 500 9303</span>
+            </a>
+            <a class="contact-card" href="mailto:eslam.rali@gmail.com">
+                <span class="c-label">Email</span>
+                <span class="c-value">eslam.rali@gmail.com</span>
+            </a>
+            <a class="contact-card cv-card"
+                href="https://drive.google.com/drive/folders/1xx4R3zmZ8hDZJJP5wJfZyK-jx6M8yPyP?usp=sharing"
+                target="_blank" rel="noopener">
+                <span class="c-label">Resume</span>
+                <span class="c-value">View / Download CV ↗</span>
+            </a>
+        </div>
         <div class="social-icons">
-            <a href="https://github.com/Begato22" target="_blank" class="social-icon">
+            <a href="https://github.com/Begato22" target="_blank" rel="noopener" class="social-icon">
                 <img src="github-icon.png" alt="GitHub" class="icon">
             </a>
-            <a href="https://www.linkedin.com/in/eslam-nour-eldeen-9057b11aa/" target="_blank" class="social-icon">
+            <a href="https://www.linkedin.com/in/eslam-nour-eldeen-9057b11aa/" target="_blank" rel="noopener"
+                class="social-icon">
                 <img src="linkedin-icon.webp" alt="LinkedIn" class="icon">
             </a>
-            <a href="https://wa.me/+201201742990" target="_blank" class="social-icon">
+            <a href="https://wa.me/+201201742990" target="_blank" rel="noopener" class="social-icon">
                 <img src="whatsapp-icon.png" alt="WhatsApp" class="icon">
             </a>
         </div>
-    </div>
-
-    </div>
-
+        <p class="footer-note">© <span id="year"></span> Eslam Nour Eldeen. Built with passion.</p>
+    </section>
 
     <script>
         document.addEventListener('DOMContentLoaded', function () {
-            // Select all project cards
-            const projectCards = document.querySelectorAll('.popular-project-card');
+            // Footer year
+            document.getElementById('year').textContent = new Date().getFullYear();
 
-            // Add click event to each card
-            projectCards.forEach(card => {
-                card.addEventListener('click', function () {
-                    const targetId = this.dataset.target; // Get the target section ID from data attribute
-                    const targetElement = document.getElementById(targetId); // Find the target section
+            // Mobile nav toggle
+            const toggle = document.getElementById('navToggle');
+            const links = document.getElementById('navLinks');
+            toggle.addEventListener('click', () => links.classList.toggle('open'));
+            links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
 
-                    if (targetElement) {
-                        // Smooth scroll to the target section
-                        targetElement.scrollIntoView({
-                            behavior: 'smooth',
-                            block: 'start'
-                        });
-                    }
-                });
-            });
+            // Navbar background on scroll
+            const navbar = document.getElementById('navbar');
+            const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 40);
+            onScroll();
+            window.addEventListener('scroll', onScroll, { passive: true });
+
+            // Reveal on scroll
+            const items = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                const io = new IntersectionObserver(entries => {
+                    entries.forEach(e => {
+                        if (e.isIntersecting) {
+                            e.target.classList.add('visible');
+                            io.unobserve(e.target);
+                        }
+                    });
+                }, { threshold: 0.12 });
+                items.forEach(el => io.observe(el));
+            } else {
+                items.forEach(el => el.classList.add('visible'));
+            }
         });
     </script>
-
 </body>
 
 </html>
