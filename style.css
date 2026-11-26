@@ -868,12 +868,109 @@ img {
     box-shadow: 0 18px 40px rgba(19, 185, 253, 0.18);
 }
 
-.project-logo {
+/* Modern phone mockup (titanium frame, Dynamic Island) */
+.phone {
+    position: relative;
+    width: 190px;
+    aspect-ratio: 9 / 19.3;
+    margin: 6px auto 18px;
+    padding: 5px;
+    border-radius: 38px;
+    background: linear-gradient(145deg, #9a9ca1 0%, #45474c 22%, #2b2c30 50%, #55575c 78%, #a4a6ab 100%);
+    box-shadow:
+        inset 0 0 0 1px rgba(255, 255, 255, 0.18),
+        0 18px 35px rgba(0, 0, 0, 0.55),
+        0 0 0 1px rgba(0, 0, 0, 0.6);
+    transition: transform 0.4s ease;
+}
+
+.popular-project-card:hover .phone {
+    transform: translateY(-4px) rotate(-2deg);
+}
+
+/* power + camera control (right side) */
+.phone::after {
+    content: "";
+    position: absolute;
+    right: -3px;
+    top: 26%;
+    width: 3px;
+    height: 13%;
+    border-radius: 0 2px 2px 0;
+    background: linear-gradient(90deg, #3a3b3f, #8d8f94);
+}
+
+/* action + volume buttons (left side) */
+.phone-btns,
+.phone-btns::before,
+.phone-btns::after {
+    position: absolute;
+    left: -3px;
+    width: 3px;
+    border-radius: 2px 0 0 2px;
+    background: linear-gradient(270deg, #3a3b3f, #8d8f94);
+}
+
+.phone-btns {
+    top: 17%;
+    height: 4.5%;
+}
+
+.phone-btns::before,
+.phone-btns::after {
+    content: "";
+    left: 0;
+    height: 190%;
+}
+
+.phone-btns::before {
+    top: 180%;
+}
+
+.phone-btns::after {
+    top: 400%;
+}
+
+.phone-screen {
+    position: relative;
     width: 100%;
-    height: 380px;
-    object-fit: cover;
+    height: 100%;
+    border-radius: 33px;
+    border: 4px solid #050506;
+    overflow: hidden;
+    background: #000;
+}
+
+/* Dynamic Island */
+.phone-screen::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 32%;
+    height: 17px;
     border-radius: 12px;
-    margin-bottom: 14px;
+    background: #000;
+    z-index: 2;
+    box-shadow: inset -12px 0 0 -9px #1b2133;
+}
+
+/* subtle glass reflection */
+.phone-screen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(125deg, rgba(255, 255, 255, 0.12) 0%, transparent 35%);
+    pointer-events: none;
+    z-index: 3;
+}
+
+.phone-screen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
 }
 
 .project-name {
@@ -1232,10 +1329,6 @@ img {
 
     .popular-project-card {
         flex: 0 1 100%;
-    }
-
-    .project-logo {
-        height: auto;
     }
 
     .contact-grid {
