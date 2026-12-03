@@ -7,6 +7,9 @@
     <title>Eslam Nour Eldeen | Flutter Developer</title>
     <meta name="description"
         content="Eslam Nour Eldeen — Flutter & Mobile Application Developer with 4+ years building cross-platform mobile, desktop and enterprise POS applications.">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
@@ -319,24 +322,139 @@
     <section class="section projects-section" id="projects">
         <div class="smart-divider"><span>Projects</span></div>
         <div class="projects-container reveal">
-            <div class="image-container">
-                <img class="projects-image" src="projects-image.webp" alt="Projects Image">
-                <div class="overlay">
-                    <a href="#popular-projects" class="view-project">View Project</a>
-                </div>
-            </div>
             <div class="projects-left">
-                <div class="projects-card">
+                <a class="projects-card" href="#popular-projects" style="--c:#13b9fd">
+                    <div class="stat-top">
+                        <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4.4 0-8 2.2-8 5v1h16v-1c0-2.8-3.6-5-8-5Z"/></svg></span>
+                    </div>
                     <h3 class="projects-count">4</h3>
-                    <p class="projects-description">Personal projects</p>
-                </div>
-                <div class="projects-card">
+                    <p class="projects-description">Personal Projects</p>
+                    <span class="stat-note">Built for learning &amp; open source</span>
+                </a>
+                <a class="projects-card" href="#companies-projects" style="--c:#22c55e">
+                    <div class="stat-top">
+                        <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2Z"/></svg></span>
+                    </div>
                     <h3 class="projects-count">3</h3>
                     <p class="projects-description">Deployed</p>
-                </div>
-                <div class="projects-card">
+                    <span class="stat-note">Live on App Store &amp; Google Play</span>
+                </a>
+                <a class="projects-card" href="#companies-projects" style="--c:#a78bfa">
+                    <div class="stat-top">
+                        <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4h4a2 2 0 0 1 2 2v1h4a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h4V6a2 2 0 0 1 2-2Zm0 3h4V6h-4v1Z"/></svg></span>
+                    </div>
                     <h3 class="projects-count">5</h3>
                     <p class="projects-description">Companies Projects</p>
+                    <span class="stat-note">Enterprise &amp; client work</span>
+                </a>
+                <a class="projects-card" href="#newly-added" style="--c:#f59e0b">
+                    <div class="stat-top">
+                        <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4 3.3 3.3-1.4 1.4-3.9-3.9V6h2v6.4Z"/></svg></span>
+                        <span class="stat-pill"><span class="pill-dot"></span>In review</span>
+                    </div>
+                    <h3 class="projects-count">1</h3>
+                    <p class="projects-description">Pending to Publish</p>
+                    <span class="stat-note">Waiting for store release</span>
+                </a>
+                <a class="projects-card" href="#working-on" style="--c:#f43f5e">
+                    <div class="stat-top">
+                        <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.6 16.6-4.6-4.6 4.6-4.6L7.2 6 1.2 12l6 6 1.4-1.4Zm6.8 0 4.6-4.6-4.6-4.6L16.8 6l6 6-6 6-1.4-1.4Z"/></svg></span>
+                        <span class="stat-pill"><span class="pill-dot"></span>Now</span>
+                    </div>
+                    <h3 class="projects-count">2</h3>
+                    <p class="projects-description">Currently Working On</p>
+                    <span class="stat-note">Actively in development</span>
+                    <div class="wip-chips">
+                        <span class="wip-chip" role="link" tabindex="0" data-target="working-on">XO</span>
+                        <span class="wip-chip" role="link" tabindex="0" data-target="snapos-project">Snapos <span class="wip-chip-tag">SaaS</span></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Newly Added ========== -->
+    <section class="section new-section" id="newly-added">
+        <div class="smart-divider"><span>Newly Added</span></div>
+        <div class="new-card reveal">
+            <span class="soon-badge"><span class="soon-dot"></span>Publishing soon on App Store &amp; Google Play</span>
+            <div class="new-card-inner">
+                <div class="phone new-phone">
+                    <span class="phone-btns"></span>
+                    <div class="phone-screen">
+                        <div class="status-bar" aria-hidden="true">
+                            <span>9:41</span>
+                            <span class="sb-battery"></span>
+                        </div>
+                        <img id="aqsatiShot" src="screens/aqsati/month.webp" alt="Aqsati app screen">
+                        <div class="home-area" aria-hidden="true"><span></span></div>
+                    </div>
+                </div>
+                <div class="new-info">
+                    <div class="new-title">
+                        <img src="screens/aqsati/icon.webp" alt="" class="new-icon">
+                        <div>
+                            <h3>Aqsati</h3>
+                            <p class="new-tagline">Monthly instalments tracker</p>
+                        </div>
+                    </div>
+                    <p class="new-desc">All your instalments in one place. Aqsati brings together phone, appliance and
+                        account instalments (like Value and Mylo), shows what you owe this month, tracks which family
+                        member or friend is paying their share, and reminds you before the last day to pay.</p>
+                    <ul class="new-features">
+                        <li>Monthly overview with a paid / remaining progress ring</li>
+                        <li>Per-person net balances with a ready WhatsApp message</li>
+                        <li>Schedule grid of every instalment by month, with late months highlighted</li>
+                        <li>Three reminders per instalment, works fully offline</li>
+                    </ul>
+                    <div class="tags">
+                        <span>Flutter</span><span>Offline-first</span><span>Local Notifications</span><span>Arabic /
+                            English (RTL)</span><span>Light &amp; Dark</span><span>Backup &amp; Restore</span>
+                    </div>
+                    <a class="new-tour" href="https://begato22.github.io/aqsaty-site/" target="_blank" rel="noopener">
+                        <span class="tour-icon" aria-hidden="true">🧭</span>
+                        <span>Curious how it works? <strong>Take a quick tour of Aqsati</strong> and see what the app
+                            does, screen by screen.</span>
+                        <span class="tour-arrow" aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== Currently Working On ========== -->
+    <section class="section new-section" id="working-on">
+        <div class="smart-divider"><span>Currently Working On</span></div>
+        <div class="new-card wip-card reveal">
+            <span class="soon-badge wip-badge"><span class="soon-dot"></span>In active development &middot; Major rebuild</span>
+            <div class="new-card-inner wip-inner">
+                <div class="wip-logo">
+                    <img src="screens/xo/logo-large.webp" alt="XO app logo" width="560" height="560">
+                </div>
+                <div class="new-info">
+                    <div class="new-title">
+                        <img src="screens/xo/logo.webp" alt="XO logo" class="new-icon wip-icon">
+                        <div>
+                            <h3>XO</h3>
+                            <p class="new-tagline wip-tagline">PlayStation lounge management system</p>
+                        </div>
+                    </div>
+                    <p class="new-desc">A professional, large-scale upgrade of an existing app. I'm rebuilding XO from
+                        the ground up into a smart,
+                        full management platform: a live dashboard for every room and device, precise control over
+                        sessions and billing, and many new features that take it far beyond a simple timer.</p>
+                    <ul class="new-features wip-features">
+                        <li>Smart real-time dashboard with every device's status at a glance</li>
+                        <li>Session timers with automatic billing (single / multi, VIP &amp; custom rates)</li>
+                        <li>Cafeteria orders, inventory and low-stock alerts</li>
+                        <li>Reservations, shifts and cashier closing reports</li>
+                        <li>Revenue analytics, peak hours and usage insights</li>
+                        <li>Roles &amp; permissions for owners, managers and staff</li>
+                    </ul>
+                    <div class="tags">
+                        <span>Flutter</span><span>Clean Architecture</span><span>Dashboard &amp; Analytics</span><span>Role-based
+                            Access</span><span>Arabic / English (RTL)</span><span>Light &amp; Dark</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -344,7 +462,7 @@
 
     <!-- ========== Popular Projects ========== -->
     <section class="section popular-projects-section" id="popular-projects">
-        <div class="smart-divider"><span>Popular Projects</span></div>
+        <div class="smart-divider"><span>Personal Projects</span></div>
         <div class="popular-projects-container">
             <a class="popular-project-card reveal" href="https://github.com/Begato22/pms" target="_blank"
                 rel="noopener">
@@ -385,7 +503,7 @@
     <section class="section popular-projects-section" id="companies-projects">
         <div class="smart-divider"><span>Companies Projects</span></div>
         <div class="popular-projects-container">
-            <a class="popular-project-card reveal"
+            <a class="popular-project-card reveal" id="snapos-project"
                 href="https://play.google.com/store/apps/details?id=com.posbankbh.popsenterprise.cloud&hl=ar"
                 target="_blank" rel="noopener">
                 <div class="phone">
@@ -395,26 +513,26 @@
                 <h3 class="project-name">Snapose</h3>
                 <p class="project-company">POSBANK ME</p>
             </a>
-            <a class="popular-project-card reveal"
-                href="https://play.google.com/store/apps/details?id=com.fitbird.stackdeans" target="_blank"
-                rel="noopener">
+            <div class="popular-project-card is-removed reveal">
+                <span class="removed-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1 5h2v6h-2V7Zm0 8h2v2h-2v-2Z"/></svg>Removed from store</span>
                 <div class="phone">
                     <span class="phone-btns"></span>
                     <div class="phone-screen"><img src="screens/fitBird.webp" alt="FitBird" loading="lazy"></div>
                 </div>
                 <h3 class="project-name">FitBird</h3>
                 <p class="project-company">Stack Deans Software</p>
-            </a>
-            <a class="popular-project-card reveal"
-                href="https://play.google.com/store/apps/details?id=ae.stackdeans.ilaundry" target="_blank"
-                rel="noopener">
+                <p class="removed-note">Unpublished by the app owner for personal reasons</p>
+            </div>
+            <div class="popular-project-card is-removed reveal">
+                <span class="removed-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1 5h2v6h-2V7Zm0 8h2v2h-2v-2Z"/></svg>Removed from store</span>
                 <div class="phone">
                     <span class="phone-btns"></span>
                     <div class="phone-screen"><img src="screens/iLaundryae.webp" alt="iLaundryae" loading="lazy"></div>
                 </div>
                 <h3 class="project-name">iLaundryae</h3>
                 <p class="project-company">Stack Deans Software</p>
-            </a>
+                <p class="removed-note">Unpublished by the app owner for personal reasons</p>
+            </div>
         </div>
     </section>
 
@@ -504,6 +622,20 @@
             toggle.addEventListener('click', () => links.classList.toggle('open'));
             links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
 
+            // "Currently Working On" chips: jump to each project's own card
+            document.querySelectorAll('.wip-chip[data-target]').forEach(chip => {
+                const go = e => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    const target = document.getElementById(chip.dataset.target);
+                    if (!target) return;
+                    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    history.replaceState(null, '', '#' + chip.dataset.target);
+                };
+                chip.addEventListener('click', go);
+                chip.addEventListener('keydown', e => (e.key === 'Enter' || e.key === ' ') && go(e));
+            });
+
             // Navbar background on scroll
             const navbar = document.getElementById('navbar');
             const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 40);
@@ -524,6 +656,54 @@
                 items.forEach(el => io.observe(el));
             } else {
                 items.forEach(el => el.classList.add('visible'));
+            }
+
+            // App cards: on hover the screenshot "launches" out of the phone like opening an app on iOS
+            if (matchMedia('(hover: hover)').matches) {
+                document.querySelectorAll('.popular-project-card').forEach(card => {
+                    const screen = card.querySelector('.phone-screen');
+                    const img = screen && screen.querySelector('img');
+                    if (!img) return;
+                    const name = card.querySelector('.project-name')?.textContent.trim() || '';
+                    const removed = card.classList.contains('is-removed');
+                    const cta = removed ? 'Removed from store'
+                        : card.href && card.href.includes('github.com') ? 'View on GitHub ↗' : 'Open app ↗';
+
+                    const launch = document.createElement('div');
+                    launch.className = 'launch';
+                    launch.setAttribute('aria-hidden', 'true');
+                    launch.innerHTML = `<img alt="" loading="lazy"><div class="launch-info"><span class="launch-name"></span><span class="launch-cta"></span></div>`;
+                    launch.querySelector('img').src = img.currentSrc || img.src;
+                    launch.querySelector('.launch-name').textContent = name;
+                    launch.querySelector('.launch-cta').textContent = cta;
+                    card.appendChild(launch);
+
+                    // Keep the launch origin pinned to the phone screen's inner box
+                    const measure = () => {
+                        const c = card.getBoundingClientRect();
+                        const s = screen.getBoundingClientRect();
+                        const b = 4; // phone-screen border
+                        card.style.setProperty('--sx', `${s.left - c.left - card.clientLeft + b}px`);
+                        card.style.setProperty('--sy', `${s.top - c.top - card.clientTop + b}px`);
+                        card.style.setProperty('--sw', `${s.width - b * 2}px`);
+                        card.style.setProperty('--sh', `${s.height - b * 2}px`);
+                    };
+                    measure();
+                    window.addEventListener('resize', measure, { passive: true });
+                });
+            }
+
+            // Newly added: cycle Aqsati screenshots inside the phone
+            const shot = document.getElementById('aqsatiShot');
+            if (shot && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                const screens = ['month', 'plans', 'people', 'schedule'].map(n => `screens/aqsati/${n}.webp`);
+                screens.forEach(src => { const p = new Image(); p.src = src; });
+                let idx = 0;
+                setInterval(() => {
+                    idx = (idx + 1) % screens.length;
+                    shot.style.opacity = 0;
+                    setTimeout(() => { shot.src = screens[idx]; shot.style.opacity = 1; }, 400);
+                }, 3200);
             }
         });
     </script>
