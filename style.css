@@ -959,19 +959,20 @@ img {
     box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5), 0 0 40px rgba(var(--glow), 0.15);
 }
 
-/* Modern phone mockup (titanium frame, Dynamic Island) */
+/* Modern phone mockup (cosmic-orange aluminum frame, Dynamic Island) */
 .phone {
     position: relative;
     width: 190px;
     aspect-ratio: 9 / 19.3;
     margin: 6px auto 18px;
-    padding: 5px;
+    padding: 4px;
     border-radius: 38px;
-    background: linear-gradient(145deg, #9a9ca1 0%, #45474c 22%, #2b2c30 50%, #55575c 78%, #a4a6ab 100%);
+    background: linear-gradient(145deg, #ffc08f 0%, #f08a45 18%, #d4652a 45%, #b8501c 62%, #e9803f 82%, #ffb27a 100%);
     box-shadow:
-        inset 0 0 0 1px rgba(255, 255, 255, 0.18),
+        inset 0 0 0 1px rgba(255, 220, 190, 0.55),
+        inset 0 0 0 2px rgba(150, 60, 15, 0.35),
         0 18px 35px rgba(0, 0, 0, 0.55),
-        0 0 0 1px rgba(0, 0, 0, 0.6);
+        0 0 0 1px rgba(90, 35, 8, 0.6);
     transition: transform 0.55s cubic-bezier(0.32, 0.72, 0, 1), filter 0.55s ease, opacity 0.55s ease;
 }
 
@@ -984,7 +985,7 @@ img {
     width: 3px;
     height: 13%;
     border-radius: 0 2px 2px 0;
-    background: linear-gradient(90deg, #3a3b3f, #8d8f94);
+    background: linear-gradient(90deg, #b8501c, #f5a06a);
 }
 
 /* action + volume buttons (left side) */
@@ -995,7 +996,7 @@ img {
     left: -3px;
     width: 3px;
     border-radius: 2px 0 0 2px;
-    background: linear-gradient(270deg, #3a3b3f, #8d8f94);
+    background: linear-gradient(270deg, #b8501c, #f5a06a);
 }
 
 .phone-btns {
@@ -1022,8 +1023,8 @@ img {
     position: relative;
     width: 100%;
     height: 100%;
-    border-radius: 33px;
-    border: 4px solid #050506;
+    border-radius: 34px;
+    border: 5px solid #050506;
     overflow: hidden;
     background: #000;
 }
