@@ -1517,6 +1517,121 @@ img {
     color: #f43f5e;
 }
 
+/* rebuild progress bar */
+.wip-progress {
+    margin: -4px 0 18px;
+}
+
+.wip-progress-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--muted);
+    letter-spacing: 0.3px;
+}
+
+.wip-progress-value {
+    font-size: 1.05rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #f43f5e, #a78bfa);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-variant-numeric: tabular-nums;
+}
+
+.wip-progress-track {
+    position: relative;
+    height: 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+}
+
+.wip-progress-fill {
+    position: relative;
+    height: 100%;
+    width: 0;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #2dd4bf, #f43f5e 55%, #8b5cf6);
+    box-shadow: 0 0 14px rgba(244, 63, 94, 0.55);
+    overflow: hidden;
+    transition: width 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.2s;
+}
+
+.wip-card.visible .wip-progress-fill {
+    width: var(--progress);
+}
+
+/* moving stripes + shine */
+.wip-progress-fill::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(-45deg,
+            rgba(255, 255, 255, 0.18) 0 8px,
+            transparent 8px 16px);
+    background-size: 22.6px 100%;
+    animation: wip-stripes 0.9s linear infinite;
+}
+
+.wip-progress-fill::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 40%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+    animation: wip-shine 2.4s ease-in-out infinite;
+}
+
+@keyframes wip-stripes {
+    to {
+        background-position: 22.6px 0;
+    }
+}
+
+@keyframes wip-shine {
+    from {
+        left: -40%;
+    }
+
+    to {
+        left: 110%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wip-progress-fill {
+        transition: none;
+    }
+
+    .wip-progress-fill::before,
+    .wip-progress-fill::after {
+        animation: none;
+    }
+}
+
+/* website hint, XO colors */
+.wip-tour {
+    border-color: rgba(244, 63, 94, 0.45);
+    background: rgba(244, 63, 94, 0.06);
+}
+
+.wip-tour strong,
+.wip-tour .tour-arrow {
+    color: #fb7185;
+}
+
+.wip-tour:hover {
+    border-color: #f43f5e;
+    background: rgba(244, 63, 94, 0.12);
+}
+
 /* big floating app logo */
 .wip-logo {
     position: relative;

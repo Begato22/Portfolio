@@ -439,6 +439,16 @@
                             <p class="new-tagline wip-tagline">PlayStation lounge management system</p>
                         </div>
                     </div>
+                    <div class="wip-progress" role="progressbar" aria-label="XO development progress"
+                        aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" style="--progress: 65%">
+                        <div class="wip-progress-head">
+                            <span>Development Progress</span>
+                            <span class="wip-progress-value" data-count="65">65%</span>
+                        </div>
+                        <div class="wip-progress-track">
+                            <div class="wip-progress-fill"></div>
+                        </div>
+                    </div>
                     <p class="new-desc">A professional, large-scale upgrade of an existing app. I'm rebuilding XO from
                         the ground up into a smart,
                         full management platform: a live dashboard for every room and device, precise control over
@@ -455,6 +465,12 @@
                         <span>Flutter</span><span>Clean Architecture</span><span>Dashboard &amp; Analytics</span><span>Role-based
                             Access</span><span>Arabic / English (RTL)</span><span>Light &amp; Dark</span>
                     </div>
+                    <a class="new-tour wip-tour" href="https://begato22.github.io/xo.eg/" target="_blank" rel="noopener">
+                        <span class="tour-icon" aria-hidden="true">🌐</span>
+                        <span>XO has its own website. <strong>Visit the XO site</strong> to explore the app and its
+                            features.</span>
+                        <span class="tour-arrow" aria-hidden="true">→</span>
+                    </a>
                 </div>
             </div>
         </div>
@@ -642,6 +658,21 @@
             onScroll();
             window.addEventListener('scroll', onScroll, { passive: true });
 
+            // Count a number up from 0 to its data-count value (used by progress bars)
+            function countUp(el) {
+                const target = +el.dataset.count;
+                if (matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = target + '%'; return; }
+                const duration = 1600, start = performance.now();
+                const step = now => {
+                    const t = Math.min((now - start) / duration, 1);
+                    const eased = 1 - Math.pow(1 - t, 3);
+                    el.textContent = Math.round(target * eased) + '%';
+                    if (t < 1) requestAnimationFrame(step);
+                };
+                el.textContent = '0%';
+                requestAnimationFrame(step);
+            }
+
             // Reveal on scroll
             const items = document.querySelectorAll('.reveal');
             if ('IntersectionObserver' in window) {
@@ -649,6 +680,7 @@
                     entries.forEach(e => {
                         if (e.isIntersecting) {
                             e.target.classList.add('visible');
+                            e.target.querySelectorAll('[data-count]').forEach(countUp);
                             io.unobserve(e.target);
                         }
                     });
