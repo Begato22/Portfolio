@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=2026-12-10">
+    <link rel="stylesheet" href="style.css?v=2026-12-17b">
 </head>
 
 <body>
@@ -350,11 +350,11 @@
                 <a class="projects-card" href="#newly-added" style="--c:#f59e0b">
                     <div class="stat-top">
                         <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4 3.3 3.3-1.4 1.4-3.9-3.9V6h2v6.4Z"/></svg></span>
-                        <span class="stat-pill"><span class="pill-dot"></span>In review</span>
+                        <span class="stat-pill"><span class="pill-dot"></span>Download now</span>
                     </div>
                     <h3 class="projects-count">1</h3>
-                    <p class="projects-description">Pending to Publish</p>
-                    <span class="stat-note">Waiting for store release</span>
+                    <p class="projects-description">Ready, Store Soon</p>
+                    <span class="stat-note">Direct download now, store release coming soon</span>
                 </a>
                 <a class="projects-card" href="#working-on" style="--c:#f43f5e">
                     <div class="stat-top">
@@ -377,7 +377,7 @@
     <section class="section new-section" id="newly-added">
         <div class="smart-divider"><span>Newly Added</span></div>
         <div class="new-card reveal">
-            <span class="soon-badge"><span class="soon-dot"></span>Publishing soon on App Store &amp; Google Play</span>
+            <span class="soon-badge"><span class="soon-dot"></span>Available to download now &middot; Store release coming soon</span>
             <div class="new-card-inner">
                 <div class="phone new-phone">
                     <span class="phone-btns"></span>
@@ -396,6 +396,20 @@
                         <div>
                             <h3>Aqsati</h3>
                             <p class="new-tagline">Monthly instalments tracker</p>
+                        </div>
+                    </div>
+                    <div class="new-download">
+                        <a class="btn btn-primary" href="https://begato22.github.io/aqsaty-site/#download"
+                            target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" />
+                            </svg>
+                            Download Aqsati
+                        </a>
+                        <div class="new-download-info">
+                            <span class="dl-platforms"><span>Android</span><span>Windows</span></span>
+                            <span class="dl-note">Direct download for now. Google Play &amp; Microsoft Store
+                                release coming soon.</span>
                         </div>
                     </div>
                     <p class="new-desc">All your instalments in one place. Aqsati brings together phone, appliance and
@@ -651,6 +665,22 @@
                 chip.addEventListener('click', go);
                 chip.addEventListener('keydown', e => (e.key === 'Enter' || e.key === ' ') && go(e));
             });
+
+            // Phones: collapse long experience bullet lists to 3 items with a toggle
+            if (matchMedia('(max-width: 600px)').matches) {
+                document.querySelectorAll('.exp-list').forEach(list => {
+                    const extra = list.children.length - 3;
+                    if (extra <= 0) return;
+                    list.classList.add('is-collapsed');
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = 'exp-more';
+                    const label = () => btn.textContent = list.classList.contains('is-collapsed') ? `Show ${extra} more ▾` : 'Show less ▴';
+                    label();
+                    btn.addEventListener('click', () => { list.classList.toggle('is-collapsed'); label(); });
+                    list.after(btn);
+                });
+            }
 
             // Navbar background on scroll
             const navbar = document.getElementById('navbar');

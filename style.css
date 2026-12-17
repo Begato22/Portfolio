@@ -1421,6 +1421,53 @@ img {
     margin-bottom: 20px;
 }
 
+/* Aqsati: direct download available now, store release later */
+.new-download {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 16px;
+    margin-bottom: 18px;
+    padding: 14px;
+    border-radius: 14px;
+    background: rgba(92, 192, 138, 0.07);
+    border: 1px solid rgba(92, 192, 138, 0.3);
+}
+
+.new-download .btn {
+    padding: 11px 22px;
+    background: linear-gradient(135deg, #5cc08a 0%, #13b9fd 100%);
+    box-shadow: 0 8px 22px rgba(92, 192, 138, 0.3);
+}
+
+.new-download-info {
+    flex: 1 1 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.dl-platforms {
+    display: flex;
+    gap: 6px;
+}
+
+.dl-platforms span {
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #5cc08a;
+    background: rgba(92, 192, 138, 0.12);
+    border: 1px solid rgba(92, 192, 138, 0.35);
+}
+
+.dl-note {
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--muted);
+}
+
 .new-features li {
     position: relative;
     padding-left: 22px;
@@ -2078,4 +2125,575 @@ img {
     font-size: 0.75rem;
     line-height: 1.4;
     color: var(--muted, #9aa4b2);
+}
+
+/* ================= Compact mobile layout =================
+   Phones: tighter spacing, multi-column grids and smaller type so each
+   screen holds more content and the page needs far less scrolling. */
+@media (max-width: 600px) {
+    body {
+        line-height: 1.5;
+    }
+
+    .section {
+        width: 92vw;
+        padding: 8px 0 22px;
+    }
+
+    .smart-divider {
+        margin: 14px auto 18px;
+    }
+
+    .smart-divider span {
+        font-size: 1rem;
+    }
+
+    /* ---- Hero ---- */
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-inner {
+        padding-top: 76px;
+        padding-bottom: 28px;
+        gap: 14px;
+    }
+
+    .profile-pic {
+        max-width: 210px;
+    }
+
+    .profile-pic img {
+        max-height: 42vh;
+    }
+
+    .pic-badge {
+        left: -18px;
+    }
+
+    .hero-hello {
+        font-size: 0.8rem;
+    }
+
+    .name {
+        font-size: 2rem;
+        margin: 4px 0 6px;
+    }
+
+    .job-title {
+        font-size: 0.95rem;
+    }
+
+    .hero-sub {
+        font-size: 0.88rem;
+        margin-top: 8px;
+    }
+
+    .hero-actions {
+        margin-top: 16px;
+        gap: 10px;
+        flex-wrap: nowrap;
+        justify-content: center;
+    }
+
+    .btn {
+        padding: 10px 18px;
+        font-size: 0.88rem;
+    }
+
+    .hero-social {
+        margin-top: 16px;
+    }
+
+    .hero-social a {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hero-social .icon {
+        width: 22px;
+        height: 22px;
+    }
+
+    /* ---- About ---- */
+    .about-grid {
+        gap: 12px;
+    }
+
+    .about-content {
+        padding: 16px;
+    }
+
+    .about-title {
+        font-size: 1.15rem;
+        margin-bottom: 4px;
+    }
+
+    .about-details {
+        font-size: 0.86rem;
+        margin-top: 8px;
+    }
+
+    .about-facts {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    .fact {
+        padding: 10px 4px;
+        border-radius: 12px;
+    }
+
+    .fact strong {
+        font-size: 1.3rem;
+    }
+
+    .fact span {
+        display: block;
+        font-size: 0.64rem;
+        line-height: 1.25;
+    }
+
+    .fact-info {
+        padding: 8px 14px;
+        border-radius: 12px;
+    }
+
+    .fact-info p {
+        padding: 6px 0;
+        font-size: 0.8rem;
+    }
+
+    /* ---- Experience ---- */
+    .timeline-item {
+        margin-bottom: 12px;
+    }
+
+    .timeline-dot {
+        top: 18px;
+    }
+
+    .exp-card {
+        padding: 14px 16px;
+        border-radius: 14px;
+    }
+
+    .exp-head {
+        gap: 6px;
+    }
+
+    .exp-head h3 {
+        font-size: 1rem;
+    }
+
+    .exp-company {
+        font-size: 0.85rem;
+    }
+
+    .exp-meta {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 4px 8px;
+    }
+
+    .exp-date {
+        font-size: 0.72rem;
+        padding: 2px 10px;
+    }
+
+    .exp-loc {
+        font-size: 0.72rem;
+        margin-top: 0;
+    }
+
+    .exp-list {
+        margin-top: 10px;
+    }
+
+    .exp-list li {
+        font-size: 0.84rem;
+        margin-bottom: 5px;
+        padding-left: 18px;
+    }
+
+    /* long bullet lists start collapsed on phones (toggle added by JS) */
+    .exp-list.is-collapsed li:nth-child(n + 4) {
+        display: none;
+    }
+
+    .exp-more {
+        margin: 2px 0 0 18px;
+        padding: 0;
+        background: none;
+        border: 0;
+        color: var(--accent);
+        font: inherit;
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .tags {
+        gap: 5px;
+        margin-top: 10px;
+    }
+
+    .tags span,
+    .tag-link {
+        font-size: 0.7rem;
+        padding: 3px 9px;
+    }
+
+    /* ---- Skills: icon beside title, tighter cards ---- */
+    .skills-grid {
+        gap: 10px;
+    }
+
+    .skill-card {
+        display: grid;
+        grid-template-columns: 34px 1fr;
+        align-items: center;
+        column-gap: 12px;
+        padding: 14px;
+        border-radius: 14px;
+    }
+
+    .skill-icon {
+        width: 34px;
+        height: 34px;
+        margin: 0;
+        border-radius: 10px;
+        font-size: 0.9rem;
+    }
+
+    .skill-card h3 {
+        font-size: 0.95rem;
+        line-height: 1.3;
+    }
+
+    .skill-card .tags,
+    .skill-card .skill-note {
+        grid-column: 1 / -1;
+    }
+
+    .skill-card .tags {
+        margin-top: 10px;
+    }
+
+    .skill-note {
+        font-size: 0.78rem;
+        margin-top: 8px;
+    }
+
+    /* ---- Projects overview: 2-column stat grid ---- */
+    .projects-left {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .projects-card:nth-child(5) {
+        grid-column: 1 / -1;
+    }
+
+    .projects-card {
+        padding: 14px;
+        border-radius: 14px;
+    }
+
+    .stat-top {
+        margin-bottom: 8px;
+    }
+
+    .stat-icon {
+        width: 32px;
+        height: 32px;
+        border-radius: 9px;
+    }
+
+    .stat-icon svg {
+        width: 17px;
+        height: 17px;
+    }
+
+    .stat-pill {
+        padding: 3px 8px;
+        font-size: 0.64rem;
+        gap: 5px;
+    }
+
+    .projects-count {
+        font-size: 2.2rem;
+    }
+
+    .projects-description {
+        font-size: 0.88rem;
+        margin-top: 4px;
+        line-height: 1.3;
+    }
+
+    .stat-note {
+        font-size: 0.7rem;
+        line-height: 1.3;
+    }
+
+    .wip-chips {
+        margin-top: 8px;
+    }
+
+    /* ---- Newly added / Working on ---- */
+    .new-card {
+        margin-top: 14px;
+    }
+
+    .new-card-inner {
+        gap: 16px;
+        padding: 34px 14px 16px;
+    }
+
+    .soon-badge {
+        top: -12px;
+        padding: 4px 10px;
+        font-size: 0.68rem;
+    }
+
+    .new-phone {
+        width: 150px;
+    }
+
+    .wip-logo {
+        max-width: 140px;
+    }
+
+    .new-title {
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    .new-icon,
+    .wip-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+    }
+
+    .new-title h3 {
+        font-size: 1.4rem;
+    }
+
+    .new-tagline {
+        font-size: 0.82rem;
+    }
+
+    .new-desc {
+        font-size: 0.85rem;
+        margin-bottom: 10px;
+    }
+
+    .new-features {
+        margin-bottom: 10px;
+    }
+
+    .new-features li {
+        font-size: 0.82rem;
+        margin-bottom: 4px;
+        padding-left: 18px;
+    }
+
+    .wip-progress {
+        margin: 0 0 12px;
+    }
+
+    .new-tour {
+        margin-top: 12px;
+        padding: 10px 12px;
+        gap: 10px;
+        font-size: 0.8rem;
+    }
+
+    /* ---- Personal / company apps: 2 phones per row ---- */
+    .popular-projects-container {
+        gap: 18px 10px;
+    }
+
+    .popular-project-card {
+        flex: 0 1 calc(50% - 5px);
+        padding: 12px 8px;
+        border-radius: 14px;
+    }
+
+    .popular-project-card .phone {
+        width: 100%;
+        max-width: 140px;
+        margin: 4px auto 10px;
+        border-radius: 26px;
+        padding: 3px;
+    }
+
+    .popular-project-card .phone-screen {
+        border-radius: 23px;
+        border-width: 4px;
+    }
+
+    .popular-project-card .phone-screen::before {
+        top: 5px;
+        height: 11px;
+    }
+
+    .project-name {
+        font-size: 0.82rem;
+        line-height: 1.3;
+    }
+
+    .project-company {
+        font-size: 0.72rem;
+        margin-top: 2px;
+    }
+
+    .removed-badge {
+        top: -11px;
+        padding: 3px 8px;
+        font-size: 0.62rem;
+        gap: 4px;
+    }
+
+    .removed-badge svg {
+        width: 11px;
+        height: 11px;
+    }
+
+    .removed-note {
+        font-size: 0.66rem;
+        margin-top: 4px;
+    }
+
+    /* ---- Education ---- */
+    .edu-grid {
+        gap: 16px;
+    }
+
+    .col-title {
+        font-size: 1.05rem;
+        margin-bottom: 10px;
+    }
+
+    .edu-card {
+        padding: 12px 16px;
+        margin-bottom: 10px;
+        border-radius: 14px;
+    }
+
+    .edu-head {
+        margin-bottom: 2px;
+    }
+
+    .edu-head h4 {
+        font-size: 0.95rem;
+    }
+
+    .edu-card .exp-company,
+    .edu-card .exp-loc,
+    .gpa {
+        font-size: 0.8rem;
+    }
+
+    .gpa {
+        margin-top: 4px;
+    }
+
+    .cert-list {
+        gap: 8px;
+    }
+
+    .cert-list li {
+        padding: 10px 14px 10px 46px;
+        border-radius: 12px;
+        font-size: 0.88rem;
+    }
+
+    .cert-list li::before {
+        left: 14px;
+        width: 22px;
+        height: 22px;
+    }
+
+    .cert-list span {
+        font-size: 0.75rem;
+    }
+
+    /* ---- Contact ---- */
+    .social-contact-section {
+        padding: 34px 4vw 24px;
+        margin-top: 16px;
+    }
+
+    .social-title {
+        font-size: 1.6rem;
+    }
+
+    .contact-sub {
+        font-size: 0.85rem;
+        margin: 6px auto 18px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .contact-card {
+        padding: 12px;
+        border-radius: 12px;
+    }
+
+    .contact-card:nth-child(n + 3) {
+        grid-column: 1 / -1;
+    }
+
+    .c-label {
+        font-size: 0.66rem;
+    }
+
+    .c-value {
+        font-size: 0.85rem;
+    }
+
+    .social-icon {
+        width: 44px;
+        height: 44px;
+    }
+
+    .social-icon .icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .footer-note {
+        margin-top: 18px;
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .new-download {
+        padding: 12px;
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+    .new-download .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .new-download-info {
+        flex-basis: 100%;
+        align-items: center;
+        text-align: center;
+    }
+
+    .dl-note {
+        font-size: 0.74rem;
+    }
 }
