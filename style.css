@@ -1565,12 +1565,6 @@ img {
     border-color: rgba(46, 230, 197, 0.4);
 }
 
-.wip-card .dl-platforms span:nth-child(2) {
-    color: #3b9cff;
-    background: rgba(59, 156, 255, 0.1);
-    border-color: rgba(59, 156, 255, 0.4);
-}
-
 .wip-card .dl-platforms span.soon {
     color: #ff9f1c;
     background: rgba(255, 159, 28, 0.1);
