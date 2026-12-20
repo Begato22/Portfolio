@@ -2825,3 +2825,10 @@ img {
         display: inline-flex;
     }
 }
+
+/* ===== Hero fills the first screen on every device ===== */
+.hero {
+    min-height: 100vh;   /* fallback for older browsers */
+    min-height: 100svh;  /* smallest viewport: mobile bar visible */
+    min-height: 100dvh;  /* dynamic: always the visible height */
+}
