@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=2026-12-17e">
+    <link rel="stylesheet" href="style.css?v=2026-12-20a">
 </head>
 
 <body>
@@ -68,6 +68,14 @@
                         <img src="assets/icons/whatsapp-icon.webp" alt="WhatsApp" class="icon">
                     </a>
                 </div>
+                <div class="hero-views" aria-live="polite">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 5c5 0 9 4.5 9 7s-4 7-9 7-9-4.5-9-7 4-7 9-7Z" />
+                        <circle cx="12" cy="12" r="3" />
+                    </svg>
+                    <span class="view-count">&mdash;</span>
+                    <span class="view-label" data-one="profile view" data-many="profile views">profile views</span>
+                </div>
             </div>
             <div class="profile-pic reveal">
                 <div class="pic-glow"></div>
@@ -75,6 +83,16 @@
                 <div class="pic-badge">
                     <strong>4+</strong>
                     <span>Years of<br>Experience</span>
+                </div>
+                <div class="pic-views" aria-live="polite">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 5c5 0 9 4.5 9 7s-4 7-9 7-9-4.5-9-7 4-7 9-7Z" />
+                        <circle cx="12" cy="12" r="3" />
+                    </svg>
+                    <div class="pv-text">
+                        <strong class="view-count">&mdash;</strong>
+                        <span class="view-label" data-one="Profile view" data-many="Profile views">Profile views</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -106,7 +124,7 @@
                 <div class="fact"><strong>100+</strong><span>Students Mentored</span></div>
                 <div class="fact-info">
                     <p><span>Location</span>Alexandria, Egypt</p>
-                    <p><span>Email</span><a href="mailto:eslam.rali@gmail.com">eslam.rali@gmail.com</a></p>
+                    <p><span>Email</span><a href="/cdn-cgi/l/email-protection#d1b4a2bdb0bcffa3b0bdb891b6bcb0b8bdffb2bebc"><span class="__cf_email__" data-cfemail="5431273835397a2635383d143339353d387a373b39">[email&#160;protected]</span></a></p>
                     <p><span>Languages</span>Arabic (Fluent), English (Intermediate)</p>
                 </div>
             </div>
@@ -628,9 +646,9 @@
                 <span class="c-label">Phone</span>
                 <span class="c-value">+20 155 500 9303</span>
             </a>
-            <a class="contact-card" href="mailto:eslam.rali@gmail.com">
+            <a class="contact-card" href="/cdn-cgi/l/email-protection#90f5e3fcf1fdbee2f1fcf9d0f7fdf1f9fcbef3fffd">
                 <span class="c-label">Email</span>
-                <span class="c-value">eslam.rali@gmail.com</span>
+                <span class="c-value"><span class="__cf_email__" data-cfemail="fc998f909d91d28e9d9095bc9b919d9590d29f9391">[email&#160;protected]</span></span>
             </a>
             <a class="contact-card cv-card"
                 href="https://drive.google.com/drive/folders/1xx4R3zmZ8hDZJJP5wJfZyK-jx6M8yPyP?usp=sharing"
@@ -654,7 +672,7 @@
         <p class="footer-note">© <span id="year"></span> Eslam Nour Eldeen. Built with passion.</p>
     </section>
 
-    <script>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
         document.addEventListener('DOMContentLoaded', function () {
             // Footer year
             document.getElementById('year').textContent = new Date().getFullYear();
@@ -781,6 +799,25 @@
                 }, 3200);
             }
         });
+    </script>
+    <!-- GoatCounter: pageview tracking + profile view counter -->
+    <script data-goatcounter="https://begato.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+    <script>
+        // Paint the site's total pageviews into the hero card and the mobile pill.
+        (function () {
+            var counts = document.querySelectorAll('.view-count');
+            var labels = document.querySelectorAll('.view-label');
+            if (!counts.length) return;
+            fetch('https://begato.goatcounter.com/counter/TOTAL.json')
+                .then(function (r) { return r.ok ? r.json() : null; })
+                .then(function (d) {
+                    if (!d || !d.count) return;
+                    var digits = String(d.count).replace(/[^0-9]/g, '');
+                    counts.forEach(function (el) { el.textContent = d.count; });
+                    labels.forEach(function (el) { el.textContent = digits === '1' ? el.dataset.one : el.dataset.many; });
+                })
+                .catch(function () { /* leave the dash if the counter is unavailable */ });
+        })();
     </script>
 </body>
 

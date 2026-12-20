@@ -2734,3 +2734,94 @@ img {
         font-size: 0.74rem;
     }
 }
+
+
+/* ================= Hero: profile views counter ================= */
+/* Desktop: stat card on the photo, under the "4+ Years of Experience" card */
+.pic-views {
+    position: absolute;
+    z-index: 2;
+    left: 0;
+    bottom: 4%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 18px;
+    border-radius: 14px;
+    background: rgba(20, 25, 34, 0.85);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(8px);
+    box-shadow: var(--shadow);
+}
+
+.pic-views svg {
+    width: 22px;
+    height: 22px;
+    flex: none;
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.pic-views .pv-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+.pic-views .view-count {
+    font-size: 1.45rem;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+}
+
+.pic-views .view-label {
+    font-size: 0.78rem;
+    color: var(--muted);
+}
+
+/* Mobile: the photo card would collide with the 4+ card, so it is replaced by a
+   compact pill under the social icons. Hidden on desktop. */
+.hero-views {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    margin-top: 18px;
+    padding: 8px 15px;
+    border-radius: 999px;
+    background: rgba(20, 25, 34, 0.85);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(8px);
+    box-shadow: var(--shadow);
+    font-size: 0.82rem;
+    color: var(--muted);
+}
+
+.hero-views svg {
+    width: 17px;
+    height: 17px;
+    flex: none;
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.hero-views .view-count {
+    font-weight: 600;
+    color: var(--text);
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 600px) {
+    .pic-views {
+        display: none;
+    }
+
+    .hero-views {
+        display: inline-flex;
+    }
+}
