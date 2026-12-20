@@ -124,7 +124,7 @@
                 <div class="fact"><strong>100+</strong><span>Students Mentored</span></div>
                 <div class="fact-info">
                     <p><span>Location</span>Alexandria, Egypt</p>
-                    <p><span>Email</span><a href="/cdn-cgi/l/email-protection#d1b4a2bdb0bcffa3b0bdb891b6bcb0b8bdffb2bebc"><span class="__cf_email__" data-cfemail="5431273835397a2635383d143339353d387a373b39">[email&#160;protected]</span></a></p>
+                    <p><span>Email</span><a href="/cdn-cgi/l/email-protection#8aeff9e6ebe7a4f8ebe6e3caede7ebe3e6a4e9e5e7"><span class="__cf_email__" data-cfemail="b7d2c4dbd6da99c5d6dbdef7d0dad6dedb99d4d8da">[email&#160;protected]</span></a></p>
                     <p><span>Languages</span>Arabic (Fluent), English (Intermediate)</p>
                 </div>
             </div>
@@ -646,9 +646,9 @@
                 <span class="c-label">Phone</span>
                 <span class="c-value">+20 155 500 9303</span>
             </a>
-            <a class="contact-card" href="/cdn-cgi/l/email-protection#90f5e3fcf1fdbee2f1fcf9d0f7fdf1f9fcbef3fffd">
+            <a class="contact-card" href="/cdn-cgi/l/email-protection#ddb8aeb1bcb0f3afbcb1b49dbab0bcb4b1f3beb2b0">
                 <span class="c-label">Email</span>
-                <span class="c-value"><span class="__cf_email__" data-cfemail="fc998f909d91d28e9d9095bc9b919d9590d29f9391">[email&#160;protected]</span></span>
+                <span class="c-value"><span class="__cf_email__" data-cfemail="2e4b5d424f43005c4f42476e49434f4742004d4143">[email&#160;protected]</span></span>
             </a>
             <a class="contact-card cv-card"
                 href="https://drive.google.com/drive/folders/1xx4R3zmZ8hDZJJP5wJfZyK-jx6M8yPyP?usp=sharing"
@@ -819,6 +819,38 @@
                 .catch(function () { /* leave the dash if the counter is unavailable */ });
         })();
     </script>
+<!-- Telegram visit alert (Cloudflare Worker). Paste just before </body>, after the GoatCounter block. -->
+    <script>
+        // One tiny ping per page load. Never blocks the page, never shows an error.
+        (function () {
+            var ENDPOINT = 'https://portfolio-visit.eslam-rali.workers.dev'; // e.g. https://portfolio-visit.yourname.workers.dev
+            var SHARED_KEY = '';                          // optional: same value as SHARED_KEY in the Worker
+            if (!ENDPOINT || ENDPOINT.indexOf('https://') !== 0) return;
+            try {
+                var payload = JSON.stringify({
+                    path: location.pathname,
+                    ref: document.referrer || '',
+                    lang: navigator.language || '',
+                    screen: window.screen ? screen.width + 'x' + screen.height : '',
+                    key: SHARED_KEY
+                });
+                fetch(ENDPOINT, {
+                    method: 'POST',
+                    mode: 'cors',
+                    keepalive: true,
+                    headers: { 'Content-Type': 'text/plain;charset=UTF-8' },
+                    body: payload
+                }).catch(function () {
+                    try {
+                        if (navigator.sendBeacon) {
+                            navigator.sendBeacon(ENDPOINT, new Blob([payload], { type: 'text/plain;charset=UTF-8' }));
+                        }
+                    } catch (e) { /* ignore */ }
+                });
+            } catch (e) { /* never break the page */ }
+        })();
+    </script>
+
 </body>
 
 </html>
