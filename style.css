@@ -653,6 +653,15 @@ img {
     color: var(--accent);
 }
 
+.exp-sublist {
+    list-style: none;
+    margin-top: 8px;
+}
+
+.exp-sublist li::before {
+    content: "•";
+}
+
 .exp-list a {
     color: var(--accent);
     text-decoration: none;
@@ -2355,7 +2364,7 @@ img {
     }
 
     /* long bullet lists start collapsed on phones (toggle added by JS) */
-    .exp-list.is-collapsed li:nth-child(n + 4) {
+    .exp-list.is-collapsed > li:nth-child(n + 4) {
         display: none;
     }
 

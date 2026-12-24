@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=2026-12-20a">
+    <link rel="stylesheet" href="style.css?v=2026-12-24a">
 </head>
 
 <body>
@@ -131,22 +131,34 @@
                         </div>
                     </div>
                     <ul class="exp-list">
-                        <li>Architected and delivered production-grade POS solutions including <a
+                        <li>Deliver new features and client-requested improvements for <a
                                 href="https://play.google.com/store/apps/details?id=com.posbankbh.popsenterprise.cloud&hl=ar"
-                                target="_blank" rel="noopener">Snapos App</a> adhering to Clean Architecture and
-                            BLoC/Cubit state management.</li>
-                        <li>Engineered dual-display UI/UX for Windows Desktop POS systems (Pops Restaurant), providing
-                            synchronized customer and cashier interface layouts.</li>
-                        <li>Implemented real-time bidirectional data synchronization using WebSockets and MQTT to
-                            coordinate instant order states between front-of-house and kitchen displays.</li>
-                        <li>Integrated Nebula payment terminals over TCP/IP and created automated slip rendering
-                            engines for ZPL and ESC/POS thermal receipt printers.</li>
-                        <li>Developed offline-first data persistence using Isar Database and SQLite, guaranteeing
-                            zero-downtime transaction capability for high-volume merchant operations.</li>
-                        <li>Utilized Cursor AI to accelerate feature implementation and refactoring, while monitoring
-                            automated build pipelines in Azure DevOps.</li>
-                        <li>Conducted code reviews, PR approvals, and technical writing entirely in English across
-                            cross-border teams.</li>
+                                target="_blank" rel="noopener">Snapos App</a>, a cross-platform POS system used by
+                            around 2,500 restaurant clients, using Clean Architecture and BLoC/Cubit.</li>
+                        <li>Independently designed and built five major features, end to end:
+                            <ul class="exp-sublist">
+                                <li><strong>AI translation:</strong> translates the app into any language on demand,
+                                    confirming the user's choice with structured outputs and storing each result on the
+                                    server for all clients to reuse.</li>
+                                <li><strong>Call center:</strong> sends each order to the nearest branch based on the
+                                    customer's address and tracks its status on a live screen.</li>
+                                <li><strong>UI abstraction layer:</strong> runs the Basic and Pro interfaces from one
+                                    codebase, choosing the right dialogs and components for the active UI.</li>
+                                <li><strong>WhatsApp invoicing:</strong> offers three sending options, including the
+                                    official Business API and a free automated mode that clients enable after accepting
+                                    a risk warning.</li>
+                                <li><strong>Live notifications:</strong> floating order updates from delivery
+                                    integrations (Jahez, MenuTree, Koinz) that do not interrupt the cashier.</li>
+                            </ul>
+                        </li>
+                        <li>Synchronized orders between front-of-house and kitchen displays in real time (WebSockets,
+                            MQTT), with offline-first storage (Isar, SQLite) to keep merchants selling during
+                            outages.</li>
+                        <li>Integrated Nebula payment terminals over TCP/IP and built slip rendering for ZPL and
+                            ESC/POS thermal printers, including Bluetooth and USB printing.</li>
+                        <li>Improved app performance with Flutter DevTools by speeding up long product lists, reducing
+                            unnecessary widget rebuilds, moving heavy work to isolates, and fixing memory leaks.</li>
+                        <li>Reviewed code, approved PRs, and wrote English documentation for cross-border teams.</li>
                     </ul>
                     <div class="tags">
                         <span>Flutter</span><span>BLoC/Cubit</span><span>Clean Architecture</span><span>Windows
@@ -170,16 +182,12 @@
                         </div>
                     </div>
                     <ul class="exp-list">
-                        <li>Developed <a href="https://play.google.com/store/apps/details?id=com.fitbird.stackdeans"
-                                target="_blank" rel="noopener">FitBird</a>, a responsive cross-platform fitness mobile
-                            application integrated with RESTful APIs.</li>
-                        <li>Built <a href="https://play.google.com/store/apps/details?id=ae.stackdeans.ilaundry"
-                                target="_blank" rel="noopener">ILaundry</a> order tracking system and Kayan playground
-                            booking platform with dual user/driver roles.</li>
-                        <li>Translated Figma UI/UX designs into pixel-perfect, responsive Flutter screens across
-                            different Android screen sizes.</li>
-                        <li>Integrated REST APIs with JSON serialization, handling loading, error, and empty states for
-                            a smooth user experience.</li>
+                        <li>Developed <strong>FitBird</strong>, a responsive cross-platform fitness app integrated with
+                            RESTful APIs.</li>
+                        <li>Built <strong>ILaundry</strong> order tracking and Kayan playground booking apps with dual
+                            user/driver roles.</li>
+                        <li>Translated Figma designs into pixel-perfect, responsive screens and integrated REST APIs
+                            with JSON serialization, handling loading, error, and empty states.</li>
                         <li>Integrated Google Maps and Firebase Cloud Messaging for real-time order tracking and push
                             notifications between customers and drivers.</li>
                         <li>Built bilingual Arabic/English interfaces with full RTL support and localization.</li>
@@ -196,49 +204,16 @@
                 <div class="exp-card">
                     <div class="exp-head">
                         <div>
-                            <h3>Teaching Assistant</h3>
-                            <p class="exp-company">Alexandria National University (Part-Time)</p>
+                            <h3>Part-Time Teaching Assistant</h3>
+                            <p class="exp-company">Alexandria National University, Alexandria University &amp; EIA</p>
                         </div>
                         <div class="exp-meta">
-                            <span class="exp-date">Sept 2023 – Present</span>
-                            <span class="exp-loc">Alexandria, Egypt</span>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <article class="timeline-item reveal">
-                <div class="timeline-dot"></div>
-                <div class="exp-card">
-                    <div class="exp-head">
-                        <div>
-                            <h3>Teaching Assistant</h3>
-                            <p class="exp-company">Faculty of Computers &amp; Data Science, Alexandria University</p>
-                        </div>
-                        <div class="exp-meta">
-                            <span class="exp-date">Feb 2022 – May 2022</span>
-                            <span class="exp-loc">Alexandria, Egypt</span>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <article class="timeline-item reveal">
-                <div class="timeline-dot"></div>
-                <div class="exp-card">
-                    <div class="exp-head">
-                        <div>
-                            <h3>Teaching Assistant</h3>
-                            <p class="exp-company">Egyptian Institute Academy (EIA)</p>
-                        </div>
-                        <div class="exp-meta">
-                            <span class="exp-date">Oct 2021 – June 2022</span>
+                            <span class="exp-date">2021 – 2026</span>
                             <span class="exp-loc">Alexandria, Egypt</span>
                         </div>
                     </div>
                     <ul class="exp-list">
-                        <li>Taught programming fundamentals and OOP concepts to 100+ students through practical
-                            exercises and hands-on mentoring.</li>
+                        <li>Taught programming fundamentals and OOP to 100+ students through hands-on exercises.</li>
                     </ul>
                 </div>
             </article>
@@ -253,7 +228,7 @@
                 <div class="skill-icon">&lt;/&gt;</div>
                 <h3>Languages &amp; Principles</h3>
                 <div class="tags">
-                    <span>Dart</span><span>Java</span><span>C/C++</span><span>Python</span><span>OOP</span><span>SOLID
+                    <span>Dart</span><span>Java</span><span>OOP</span><span>SOLID
                         Principles</span><span>Design Patterns</span><span>Data Structures &amp; Algorithms</span>
                 </div>
             </div>
@@ -262,7 +237,17 @@
                 <h3>Frameworks &amp; Architecture</h3>
                 <div class="tags">
                     <span>Flutter (Mobile, Tablet &amp; Windows Desktop Dual-Display UI)</span><span>Clean
-                        Architecture</span><span>BLoC / Cubit</span>
+                        Architecture</span><span>BLoC / Cubit</span><span>Provider</span><span>Equatable</span><span>GetIt
+                        &amp; Injectable (DI)</span><span>GoRouter</span><span>Deep
+                        Linking</span><span>CustomPainter</span><span>Slivers</span><span>Isolates</span>
+                </div>
+            </div>
+            <div class="skill-card reveal">
+                <div class="skill-icon">❖</div>
+                <h3>Libraries</h3>
+                <div class="tags">
+                    <span>Dio</span><span>Retrofit</span><span>Freezed</span><span>json_serializable</span><span>easy_localization</span><span>Flutter
+                        Local Notifications</span><span>Syncfusion Charts</span>
                 </div>
             </div>
             <div class="skill-card reveal">
@@ -277,7 +262,8 @@
                 <div class="skill-icon">▤</div>
                 <h3>Databases &amp; Offline Persistence</h3>
                 <div class="tags">
-                    <span>Isar Database</span><span>SQLite / SQFlite</span><span>Hive</span>
+                    <span>Isar Database</span><span>Drift</span><span>SQLite / SQFlite</span><span>Hive</span><span>Code
+                        Generation (build_runner, isar_generator, drift_dev)</span>
                 </div>
             </div>
             <div class="skill-card reveal">
@@ -285,14 +271,14 @@
                 <h3>Hardware &amp; Terminals Integration</h3>
                 <div class="tags">
                     <span>Nebula Payment Terminals (TCP/IP)</span><span>ESC/POS &amp; ZPL thermal
-                        printers</span><span>Network Hardware Communication</span>
+                        printers</span><span>Bluetooth / USB Printing</span><span>Network Hardware Communication</span>
                 </div>
             </div>
             <div class="skill-card reveal">
                 <div class="skill-icon">✦</div>
                 <h3>AI-Assisted Development</h3>
                 <div class="tags">
-                    <span>Claude AI</span><span>Cursor AI</span><span>Codex</span><span>GitHub Copilot</span>
+                    <span>Claude Code</span><span>OpenAI Codex</span><span>Cursor AI IDE</span><span>GitHub Copilot</span>
                 </div>
                 <p class="skill-note">Integrated daily for fast code generation, refactoring, and debugging.</p>
             </div>
@@ -302,8 +288,9 @@
                 <div class="tags">
                     <span>Git</span><span>GitHub</span><span>GitLab</span><span>Microsoft
                         Azure</span><span>CI/CD</span><span>GitHub Actions</span><span>Docker
-                        (basic)</span><span>Firebase</span><span>Flutter DevTools</span><span>Android
-                        Studio</span><span>VS Code</span><span>Jira</span>
+                        (basic)</span><span>Firebase (Cloud Messaging, App
+                        Distribution)</span><span>Sentry</span><span>Flutter DevTools</span><span>Performance
+                        Profiling</span><span>Jira</span>
                 </div>
             </div>
             <div class="skill-card reveal">
@@ -553,11 +540,11 @@
                     <span class="phone-btns"></span>
                     <div class="phone-screen"><img src="assets/screens/pops-enterprise.webp" alt="Snapos" loading="lazy"></div>
                 </div>
-                <h3 class="project-name">Snapose</h3>
+                <h3 class="project-name">Snapos</h3>
                 <p class="project-company">POSBANK ME</p>
             </a>
             <div class="popular-project-card is-removed reveal">
-                <span class="removed-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1 5h2v6h-2V7Zm0 8h2v2h-2v-2Z"/></svg>Removed from store</span>
+                <span class="removed-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1 5h2v6h-2V7Zm0 8h2v2h-2v-2Z"/></svg>No longer listed</span>
                 <div class="phone">
                     <span class="phone-btns"></span>
                     <div class="phone-screen"><img src="assets/screens/fitBird.webp" alt="FitBird" loading="lazy"></div>
@@ -567,7 +554,7 @@
                 <p class="removed-note">Unpublished by the app owner for personal reasons</p>
             </div>
             <div class="popular-project-card is-removed reveal">
-                <span class="removed-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1 5h2v6h-2V7Zm0 8h2v2h-2v-2Z"/></svg>Removed from store</span>
+                <span class="removed-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1 5h2v6h-2V7Zm0 8h2v2h-2v-2Z"/></svg>No longer listed</span>
                 <div class="phone">
                     <span class="phone-btns"></span>
                     <div class="phone-screen"><img src="assets/screens/iLaundryae.webp" alt="iLaundryae" loading="lazy"></div>
@@ -585,14 +572,6 @@
         <div class="edu-grid">
             <div class="edu-col reveal">
                 <h3 class="col-title">Education</h3>
-                <div class="edu-card">
-                    <div class="edu-head">
-                        <h4>MSc in Computer Science</h4>
-                        <span class="exp-date">2022 – Paused</span>
-                    </div>
-                    <p class="exp-company">Alexandria University</p>
-                    <p class="exp-loc">Alexandria, Egypt</p>
-                </div>
                 <div class="edu-card">
                     <div class="edu-head">
                         <h4>BSc in Computer Science</h4>
@@ -741,7 +720,7 @@
                     if (!img) return;
                     const name = card.querySelector('.project-name')?.textContent.trim() || '';
                     const removed = card.classList.contains('is-removed');
-                    const cta = removed ? 'Removed from store'
+                    const cta = removed ? 'No longer listed'
                         : card.href && card.href.includes('github.com') ? 'View on GitHub ↗' : 'Open app ↗';
 
                     const launch = document.createElement('div');
