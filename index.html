@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=2026-12-24a">
+    <link rel="stylesheet" href="style.css?v=2026-12-27g">
 </head>
 
 <body>
@@ -334,16 +334,20 @@
                     <p class="projects-description">Companies Projects</p>
                     <span class="stat-note">Enterprise &amp; client work</span>
                 </a>
-                <a class="projects-card" href="#newly-added" style="--c:#f59e0b">
+                <a class="projects-card" href="#xo-project" style="--c:#f59e0b">
                     <div class="stat-top">
                         <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4 3.3 3.3-1.4 1.4-3.9-3.9V6h2v6.4Z"/></svg></span>
                         <span class="stat-pill"><span class="pill-dot"></span>Download now</span>
                     </div>
-                    <h3 class="projects-count">1</h3>
+                    <h3 class="projects-count">2</h3>
                     <p class="projects-description">Ready, Store Soon</p>
                     <span class="stat-note">Direct download now, store release coming soon</span>
+                    <div class="wip-chips">
+                        <span class="wip-chip" role="link" tabindex="0" data-target="xo-project">XO</span>
+                        <span class="wip-chip" role="link" tabindex="0" data-target="aqsati-project">Aqsati</span>
+                    </div>
                 </a>
-                <a class="projects-card" href="#working-on" style="--c:#f43f5e">
+                <a class="projects-card" href="#ashbek-project" style="--c:#f43f5e">
                     <div class="stat-top">
                         <span class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.6 16.6-4.6-4.6 4.6-4.6L7.2 6 1.2 12l6 6 1.4-1.4Zm6.8 0 4.6-4.6-4.6-4.6L16.8 6l6 6-6 6-1.4-1.4Z"/></svg></span>
                         <span class="stat-pill"><span class="pill-dot"></span>Now</span>
@@ -352,7 +356,7 @@
                     <p class="projects-description">Currently Working On</p>
                     <span class="stat-note">Actively in development</span>
                     <div class="wip-chips">
-                        <span class="wip-chip" role="link" tabindex="0" data-target="working-on">XO</span>
+                        <span class="wip-chip" role="link" tabindex="0" data-target="ashbek-project">Ashbek</span>
                         <span class="wip-chip" role="link" tabindex="0" data-target="snapos-project">Snapos <span class="wip-chip-tag">SaaS</span></span>
                     </div>
                 </a>
@@ -363,7 +367,60 @@
     <!-- ========== Newly Added ========== -->
     <section class="section new-section" id="newly-added">
         <div class="smart-divider"><span>Newly Added</span></div>
-        <div class="new-card reveal">
+        <div class="new-card wip-card reveal" id="xo-project">
+            <span class="soon-badge wip-badge"><span class="soon-dot"></span>Available to download now &middot; Store release coming soon</span>
+            <div class="new-card-inner wip-inner">
+                <div class="wip-logo">
+                    <img src="assets/screens/xo/logo-large.webp" alt="XO app logo" width="560" height="560">
+                </div>
+                <div class="new-info">
+                    <div class="new-title">
+                        <img src="assets/screens/xo/logo.webp" alt="XO logo" class="new-icon wip-icon">
+                        <div>
+                            <h3>XO</h3>
+                            <p class="new-tagline wip-tagline">PlayStation lounge management system</p>
+                        </div>
+                    </div>
+                    <div class="new-download">
+                        <a class="btn btn-primary" href="https://begato22.github.io/xo.eg/#dl" target="_blank"
+                            rel="noopener">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" />
+                            </svg>
+                            Download XO
+                        </a>
+                        <div class="new-download-info">
+                            <span class="dl-platforms"><span>Android</span><span>Windows</span><span
+                                    class="soon">iOS &middot; Soon</span></span>
+                            <span class="dl-note">Direct download links for now. Store release coming soon.</span>
+                        </div>
+                    </div>
+                    <p class="new-desc">A professional, large-scale upgrade of an existing app. I rebuilt XO from
+                        the ground up into a smart,
+                        full management platform: a live dashboard for every room and device, precise control over
+                        sessions and billing, and many new features that take it far beyond a simple timer.</p>
+                    <ul class="new-features wip-features">
+                        <li>Smart real-time dashboard with every device's status at a glance</li>
+                        <li>Session timers with automatic billing (single / multi, VIP &amp; custom rates)</li>
+                        <li>Cafeteria orders, inventory and low-stock alerts</li>
+                        <li>Reservations, shifts and cashier closing reports</li>
+                        <li>Revenue analytics, peak hours and usage insights</li>
+                        <li>Roles &amp; permissions for owners, managers and staff</li>
+                    </ul>
+                    <div class="tags">
+                        <span>Flutter</span><span>Clean Architecture</span><span>Dashboard &amp; Analytics</span><span>Role-based
+                            Access</span><span>Arabic / English (RTL)</span><span>Light &amp; Dark</span>
+                    </div>
+                    <a class="new-tour wip-tour" href="https://begato22.github.io/xo.eg/" target="_blank" rel="noopener">
+                        <span class="tour-icon" aria-hidden="true">🌐</span>
+                        <span>XO has its own website. <strong>Visit the XO site</strong> to explore the app and its
+                            features.</span>
+                        <span class="tour-arrow" aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="new-card reveal" id="aqsati-project">
             <span class="soon-badge"><span class="soon-dot"></span>Available to download now &middot; Store release coming soon</span>
             <div class="new-card-inner">
                 <div class="phone new-phone">
@@ -394,7 +451,8 @@
                             Download Aqsati
                         </a>
                         <div class="new-download-info">
-                            <span class="dl-platforms"><span>Android</span><span>Windows</span></span>
+                            <span class="dl-platforms"><span>Android</span><span>Windows</span><span
+                                    class="soon">iOS &middot; Soon</span></span>
                             <span class="dl-note">Direct download links for now. Store release coming soon.</span>
                         </div>
                     </div>
@@ -425,64 +483,50 @@
     <!-- ========== Currently Working On ========== -->
     <section class="section new-section" id="working-on">
         <div class="smart-divider"><span>Currently Working On</span></div>
-        <div class="new-card wip-card reveal">
-            <span class="soon-badge wip-badge"><span class="soon-dot"></span>In active development &middot; Major rebuild</span>
+        <div class="new-card wip-card ashbek-card reveal" id="ashbek-project">
+            <span class="soon-badge wip-badge"><span class="soon-dot"></span>In development now</span>
             <div class="new-card-inner wip-inner">
                 <div class="wip-logo">
-                    <img src="assets/screens/xo/logo-large.webp" alt="XO app logo" width="560" height="560">
+                    <picture>
+                        <source srcset="assets/screens/ashbek/logo.webp" media="(prefers-reduced-motion: reduce)">
+                        <img src="assets/screens/ashbek/logo-animated.webp" alt="Ashbek app logo" width="437" height="317">
+                    </picture>
                 </div>
                 <div class="new-info">
                     <div class="new-title">
-                        <img src="assets/screens/xo/logo.webp" alt="XO logo" class="new-icon wip-icon">
+                        <img src="assets/screens/ashbek/icon.webp" alt="" class="new-icon wip-icon">
                         <div>
-                            <h3>XO</h3>
-                            <p class="new-tagline wip-tagline">PlayStation lounge management system</p>
+                            <h3>Ashbek</h3>
+                            <p class="new-tagline wip-tagline">One smart page for a person or a business</p>
                         </div>
                     </div>
-                    <div class="wip-progress" role="progressbar" aria-label="XO development progress"
-                        aria-valuemin="0" aria-valuemax="100" aria-valuenow="90" style="--progress: 90%">
+                    <div class="wip-progress" role="progressbar" aria-label="Ashbek development progress"
+                        aria-valuemin="0" aria-valuemax="100" aria-valuenow="15" style="--progress: 15%">
                         <div class="wip-progress-head">
                             <span>Development Progress</span>
-                            <span class="wip-progress-value" data-count="90">90%</span>
+                            <span class="wip-progress-value" data-count="15">15%</span>
                         </div>
                         <div class="wip-progress-track">
                             <div class="wip-progress-fill"></div>
                         </div>
                     </div>
-                    <div class="new-download">
-                        <a class="btn btn-primary" href="https://begato22.github.io/xo.eg/#dl" target="_blank"
-                            rel="noopener">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14" />
-                            </svg>
-                            Download XO
-                        </a>
-                        <div class="new-download-info">
-                            <span class="dl-platforms"><span>Android</span><span>Windows</span><span
-                                    class="soon">iOS &middot; Soon</span></span>
-                            <span class="dl-note">Direct download links for now. Store release coming soon.</span>
-                        </div>
-                    </div>
-                    <p class="new-desc">A professional, large-scale upgrade of an existing app. I'm rebuilding XO from
-                        the ground up into a smart,
-                        full management platform: a live dashboard for every room and device, precise control over
-                        sessions and billing, and many new features that take it far beyond a simple timer.</p>
+                    <p class="new-desc">Everything about you in one tap. Ashbek lets anyone build a page with their
+                        links, contact details and menu, then share it with a card, a keychain or a sticker on the back
+                        of their phone.</p>
                     <ul class="new-features wip-features">
-                        <li>Smart real-time dashboard with every device's status at a glance</li>
-                        <li>Session timers with automatic billing (single / multi, VIP &amp; custom rates)</li>
-                        <li>Cafeteria orders, inventory and low-stock alerts</li>
-                        <li>Reservations, shifts and cashier closing reports</li>
-                        <li>Revenue analytics, peak hours and usage insights</li>
-                        <li>Roles &amp; permissions for owners, managers and staff</li>
+                        <li>One page for a business or a personal profile</li>
+                        <li>14 kinds of links, reordered by drag and hidden without deleting</li>
+                        <li>Menu upload as a PDF or photos, WhatsApp orders and Google reviews</li>
+                        <li>Share by card, keychain, phone sticker, QR code or link</li>
                     </ul>
                     <div class="tags">
-                        <span>Flutter</span><span>Clean Architecture</span><span>Dashboard &amp; Analytics</span><span>Role-based
-                            Access</span><span>Arabic / English (RTL)</span><span>Light &amp; Dark</span>
+                        <span>Flutter</span><span>Clean Architecture</span><span>Bloc / Cubit</span><span>REST
+                            API</span><span>QR Sharing</span><span>Arabic / English (RTL)</span>
                     </div>
-                    <a class="new-tour wip-tour" href="https://begato22.github.io/xo.eg/" target="_blank" rel="noopener">
+                    <a class="new-tour wip-tour" href="https://begato22.github.io/ashbek.eg/" target="_blank" rel="noopener">
                         <span class="tour-icon" aria-hidden="true">🌐</span>
-                        <span>XO has its own website. <strong>Visit the XO site</strong> to explore the app and its
-                            features.</span>
+                        <span>Ashbek has its own website. <strong>Visit the Ashbek site</strong> to try building a page
+                            and see the idea in action.</span>
                         <span class="tour-arrow" aria-hidden="true">→</span>
                     </a>
                 </div>
@@ -644,18 +688,65 @@
             toggle.addEventListener('click', () => links.classList.toggle('open'));
             links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
 
-            // "Currently Working On" chips: jump to each project's own card
+            // Project chips in the overview tiles: jump to each project's own card
             document.querySelectorAll('.wip-chip[data-target]').forEach(chip => {
                 const go = e => {
                     e.preventDefault();
                     e.stopPropagation();
                     const target = document.getElementById(chip.dataset.target);
                     if (!target) return;
-                    target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    target.scrollIntoView({ behavior: 'smooth', block: target.matches('.new-card') ? 'start' : 'center' });
                     history.replaceState(null, '', '#' + chip.dataset.target);
                 };
                 chip.addEventListener('click', go);
                 chip.addEventListener('keydown', e => (e.key === 'Enter' || e.key === ' ') && go(e));
+            });
+
+            // Fit project cards: each card stays inside one screen (target height = its CSS min-height)
+            const projectCards = [...document.querySelectorAll('.new-card')];
+            function fitCards() {
+                const minZoom = matchMedia('(max-width: 600px)').matches ? 0.86 : 0.78;
+                projectCards.forEach(card => {
+                    const inner = card.querySelector('.new-card-inner');
+                    const badge = card.querySelector('.soon-badge');
+                    inner.style.zoom = badge.style.zoom = '';
+                    if (card.classList.contains('is-open')) return;
+                    const max = parseFloat(getComputedStyle(card).minHeight) + 1;
+                    // wide screens start enlarged, then shrink until the card fits
+                    let z = innerWidth >= 1000 ? Math.min(Math.max(card.offsetWidth / 1060, 1), 1.8) : 1;
+                    inner.style.zoom = z.toFixed(2);
+                    while (card.offsetHeight > max && z - 0.02 >= minZoom) inner.style.zoom = (z -= 0.02).toFixed(2);
+                });
+                // same scale on every card, so buttons and text match between projects
+                if (innerWidth <= 600) return;
+                const inners = projectCards.map(card => card.querySelector('.new-card-inner'));
+                const scale = Math.min(...inners.map(inner => +inner.style.zoom || 1));
+                inners.forEach(inner => inner.style.zoom = scale);
+                if (scale > 1) projectCards.forEach(card => card.querySelector('.soon-badge').style.zoom = scale);
+            }
+            projectCards.forEach(card => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'card-more';
+                const label = open => { btn.textContent = open ? 'Show less ▴' : 'Show more ▾'; btn.setAttribute('aria-expanded', open); };
+                label(false);
+                btn.addEventListener('click', () => {
+                    const open = card.classList.toggle('is-open');
+                    label(open);
+                    fitCards();
+                    if (!open) card.scrollIntoView({ block: 'start' });
+                });
+                card.querySelector('.new-features').after(btn);
+            });
+            fitCards();
+            window.addEventListener('load', fitCards);
+            document.fonts?.ready.then(fitCards);
+            let fitWidth = innerWidth, fitHeight = innerHeight;
+            window.addEventListener('resize', () => {
+                // ignore the small height changes of a phone's address bar
+                if (innerWidth === fitWidth && innerWidth <= 600 && Math.abs(innerHeight - fitHeight) < 120) return;
+                fitWidth = innerWidth; fitHeight = innerHeight;
+                fitCards();
             });
 
             // Phones: collapse long experience bullet lists to 3 items with a toggle
